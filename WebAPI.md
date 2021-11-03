@@ -15,5 +15,8 @@ To work with Steam WebAPI, you need to create an object `SteamWebAPI`. Input par
 ```nim
 var key = "YOUSTEAMWEBAPIKEY0123456789"
 var steamWebAPI = newSteamWebAPI(key)
+# or
+# var steamWebAPI = newSteamWebAPI()
 ```
+
 
