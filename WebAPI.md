@@ -8,9 +8,9 @@ import steam/webapi, json
 
 ***
 
-# How to use
-
-To work with Steam WebAPI, you need to create an object `SteamWebAPI`. Input parameter `key` is optional.
+# WebAPI call
+## Create object `SteamWebAPI`
+Input parameter `key` is optional.
 
 ```nim
 var key = "YOUSTEAMWEBAPIKEY0123456789"
