@@ -34,6 +34,24 @@ var steamWebAPI = newSteamWebAPI(key)
 let interfaceName = "ISteamWebAPIUtil"
 let methodName = "GetServerInfo"
 let versionAPI = 1
+
 let result = steamWebAPI.call(interfaceName, methodName, versionAPI)
+```
+The parameter `key` is substituted automatically.
+
+## Call with params
+Method `newParam` takes 2 string values where the first is the parameter name the second is the parameter value and return `Param`v.
+To call you need to pass the sequence `Param`.
+```nim
+let params = @[newParam("appid","730"), newParam("version","5")]
+
+let interfaceName = "ISteamApps"
+let methodName = "UpToDateCheck"
+let versionAPI = 1
+
+let result = steamWebAPI.call(interfaceName, methodName, versionAPI, params)
+
+# result
+# @[{"response":{"success":true,"up_to_date":false,"version_is_listable":false,"required_version":13807,"message":"Your server is out of date, please upgrade"}}]
 ```
 The parameter `key` is substituted automatically.
