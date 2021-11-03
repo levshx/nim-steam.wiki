@@ -40,7 +40,7 @@ let result = steamWebAPI.call(interfaceName, methodName, versionAPI)
 The parameter `key` is substituted automatically.
 
 ## Call with params
-Method `newParam` takes 2 string values where the first is the parameter name the second is the parameter value and return `Param`v.
+Method `newParam` return `Param` and takes 2 string values, where the first is name, the second is value.
 To call you need to pass the sequence `Param`.
 ```nim
 let params = @[newParam("appid","730"), newParam("version","5")]
