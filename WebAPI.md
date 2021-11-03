@@ -19,8 +19,9 @@ The list of available APIs initializes when creating an object.
 var key = "YOUSTEAMWEBAPIKEY0123456789"
 var steamWebAPI = newSteamWebAPI(key)
 ```
-### Standard ISteamWebAPIUtil methods
+## Standard ISteamWebAPIUtil methods
 `SteamWebAPI.getSupportedAPIList()` return the `JsonNode` structure of the available interfaces, methods and their parameters for your WebAPI session.
+
 `SteamWebAPI.getServerInfo()` return the `JsonNode` structure of the minimal steam server information.
 
 ## Call without parameters
