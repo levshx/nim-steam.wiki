@@ -15,6 +15,8 @@ import steam/webapi, json
 Input parameter `key` is optional.
 The list of available APIs initializes when creating an object.
 
+[Get steam WebAPI key](https://steamcommunity.com/dev/apikey)
+
 ```nim
 var key = "YOUSTEAMWEBAPIKEY0123456789"
 var steamWebAPI = newSteamWebAPI(key)
